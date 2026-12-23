@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Crazy Clock: a white alarm clock on orange, tilted like it's jumping -->
+    <group android:rotation="-10" android:pivotX="54" android:pivotY="56">
+        <path android:fillColor="#FFFFFFFF" android:pathData="M35.5,43A8,8 0,0 1,47 31.5Z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M61,31.5A8,8 0,0 1,72.5 43Z" />
+        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M45,70L41,76M63,70L67,76" />
+        <path android:fillColor="#FFFF6B35" android:strokeColor="#FFFFFFFF" android:strokeWidth="4"
+            android:pathData="M54,57m-17,0a17,17 0,1 1,34 0a17,17 0,1 1,-34 0" />
+        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="3.6" android:strokeLineCap="round" android:pathData="M54,57L47,52M54,57L62.5,50" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M54,57m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+    </group>
+</vector>

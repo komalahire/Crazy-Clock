@@ -1,0 +1,5 @@
+<resources>
+    <!-- Launch background: dark, matching the app's default dark theme. -->
+    <color name="window_background">#FF0B0B0B</color>
+    <color name="icon_bg">#FFFF6B35</color>
+</resources>
